@@ -6,7 +6,7 @@
   />
 </p>
 
-### Junior Frontend / Full-Stack Developer | Next.js | React.js | TypeScript | Node.js
+### Frontend / Full-Stack Developer | Next.js | React.js | TypeScript | Node.js
 
 I'm a developer passionate about building modern, responsive, and user-friendly web applications.
 I enjoy developing both frontend and backend solutions, turning ideas into practical applications while continuously improving my technical skills and exploring new technologies.
