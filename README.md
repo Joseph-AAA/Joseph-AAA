@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./Neon%20Developer%20Portfolio%20Workspace.png"
+    src="./Neon%20Developer%20Portfolio%20Hero.png"
     alt="Joseph - Junior Full-Stack Developer"
     width="100%"
   />
